@@ -1,6 +1,5 @@
 package com.daadosetad.app.ui
 
-import android.app.Activity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -17,7 +16,6 @@ import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SouthWest
-import androidx.compose.material.icons.filled.West
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.NorthEast
 import androidx.compose.material3.*
@@ -53,7 +51,7 @@ private val SoftText = Color(0xFF607D8B)
 fun AppRoot(store: Store) {
     var screen by remember { mutableStateOf("home") }
     var selectedId by remember { mutableStateOf<Long?>(null) }
-    var version by remember { mutableIntStateOf(0) }
+    var version by remember { mutableStateOf(0) }
 
     fun refresh() { version++ }
 
