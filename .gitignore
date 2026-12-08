@@ -4,3 +4,8 @@ app/build/
 local.properties
 *.log
 *.logbash
+*.jks
+*.keystore
+release_keystore_base64.txt
+keystore_info_KEEP_SAFE.txt
+signing_fingerprints_LOCAL_KEEP_SAFE.txt
