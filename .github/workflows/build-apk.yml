@@ -38,5 +38,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: daftar-hesab-moshtari-debug-apk
+          name: daftar-hesab-moshtari-v1-1-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
