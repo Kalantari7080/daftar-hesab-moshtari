@@ -31,36 +31,40 @@ jobs:
         with:
           gradle-version: 8.10.2
 
-      - name: Decode release keystore
-        run: echo "${{ secrets.RELEASE_KEYSTORE_BASE64 }}" | base64 -d > release.jks
+      - name: Decode and verify keystore
+        env:
+          B64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          SP: ${{ secrets.KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.KEY_ALIAS }}
+          KP: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          [ -n "$B64" ] || { echo "Secret RELEASE_KEYSTORE_BASE64 خالی است"; exit 1; }
+          [ -n "$SP" ] || { echo "Secret KEYSTORE_PASSWORD خالی است"; exit 1; }
+          [ -n "$KA" ] || { echo "Secret KEY_ALIAS خالی است"; exit 1; }
+          [ -n "$KP" ] || { echo "Secret KEY_PASSWORD خالی است"; exit 1; }
+          printf "%s" "$B64" | base64 -d > "$GITHUB_WORKSPACE/release.jks"
+          ls -l "$GITHUB_WORKSPACE/release.jks"
+          keytool -list -keystore "$GITHUB_WORKSPACE/release.jks" -storepass "$SP" -alias "$KA"
 
-      - name: Build release APK and AAB
+      - name: Build release APK
         env:
           KEYSTORE_FILE: ${{ github.workspace }}/release.jks
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: gradle clean assembleRelease bundleRelease --no-daemon --stacktrace
+        run: gradle clean assembleRelease --no-daemon --stacktrace
 
-      - name: Show SHA fingerprints
+      - name: Save SHA fingerprints
         env:
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-        run: |
-          keytool -list -v -keystore release.jks -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" > signing_fingerprints.txt
-          cat signing_fingerprints.txt
+          SP: ${{ secrets.KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.KEY_ALIAS }}
+        run: keytool -list -v -keystore "$GITHUB_WORKSPACE/release.jks" -storepass "$SP" -alias "$KA" > signing_fingerprints.txt
 
       - name: Upload official APK
         uses: actions/upload-artifact@v4
         with:
           name: daftar-hesab-moshtari-official-release-apk
           path: app/build/outputs/apk/release/app-release.apk
-
-      - name: Upload official AAB
-        uses: actions/upload-artifact@v4
-        with:
-          name: daftar-hesab-moshtari-google-play-aab
-          path: app/build/outputs/bundle/release/app-release.aab
 
       - name: Upload fingerprints
         uses: actions/upload-artifact@v4

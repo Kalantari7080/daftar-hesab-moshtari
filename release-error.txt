@@ -1,0 +1,640 @@
+release	UNKNOWN STEP	﻿2026-12-09T05:02:40.7878584Z Current runner version: '2.338.2'
+release	UNKNOWN STEP	2026-12-09T05:02:40.7904627Z ##[group]Runner Image Provisioner
+release	UNKNOWN STEP	2026-12-09T05:02:40.7905671Z Hosted Compute Agent
+release	UNKNOWN STEP	2026-12-09T05:02:40.7906315Z Version: 20261111.635
+release	UNKNOWN STEP	2026-12-09T05:02:40.7907073Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+release	UNKNOWN STEP	2026-12-09T05:02:40.7907857Z Build Date: 2026-11-11T01:49:01Z
+release	UNKNOWN STEP	2026-12-09T05:02:40.7908616Z Worker ID: {daf47122-5088-4590-9e0b-791780a7f6e4}
+release	UNKNOWN STEP	2026-12-09T05:02:40.7909836Z Region: northcentralus
+release	UNKNOWN STEP	2026-12-09T05:02:40.7910621Z Cloud: Azure
+release	UNKNOWN STEP	2026-12-09T05:02:40.7911183Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:40.7912651Z ##[group]Operating System
+release	UNKNOWN STEP	2026-12-09T05:02:40.7913339Z Ubuntu
+release	UNKNOWN STEP	2026-12-09T05:02:40.7913947Z 26.04.1
+release	UNKNOWN STEP	2026-12-09T05:02:40.7914506Z LTS
+release	UNKNOWN STEP	2026-12-09T05:02:40.7915055Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:40.7915723Z ##[group]Runner Image
+release	UNKNOWN STEP	2026-12-09T05:02:40.7916384Z Image: ubuntu-26.04
+release	UNKNOWN STEP	2026-12-09T05:02:40.7917011Z Version: 20261129.15.1
+release	UNKNOWN STEP	2026-12-09T05:02:40.7918336Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+release	UNKNOWN STEP	2026-12-09T05:02:40.7919989Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+release	UNKNOWN STEP	2026-12-09T05:02:40.7921408Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:40.7922690Z ##[group]GITHUB_TOKEN Permissions
+release	UNKNOWN STEP	2026-12-09T05:02:40.7925275Z Contents: read
+release	UNKNOWN STEP	2026-12-09T05:02:40.7925986Z Metadata: read
+release	UNKNOWN STEP	2026-12-09T05:02:40.7926645Z Packages: read
+release	UNKNOWN STEP	2026-12-09T05:02:40.7927236Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:40.7929847Z Secret source: Actions
+release	UNKNOWN STEP	2026-12-09T05:02:40.7931158Z Cache mode: write
+release	UNKNOWN STEP	2026-12-09T05:02:40.7932346Z Prepare workflow directory
+release	UNKNOWN STEP	2026-12-09T05:02:40.8269711Z Prepare all required actions
+release	UNKNOWN STEP	2026-12-09T05:02:40.8318175Z Getting action download info
+release	UNKNOWN STEP	2026-12-09T05:02:41.1699420Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+release	UNKNOWN STEP	2026-12-09T05:02:41.2563852Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+release	UNKNOWN STEP	2026-12-09T05:02:41.5957895Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
+release	UNKNOWN STEP	2026-12-09T05:02:42.1895538Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+release	UNKNOWN STEP	2026-12-09T05:02:42.4445388Z Complete job name: release
+release	UNKNOWN STEP	2026-12-09T05:02:42.5605266Z ##[group]Run actions/checkout@v4
+release	UNKNOWN STEP	2026-12-09T05:02:42.5606742Z with:
+release	UNKNOWN STEP	2026-12-09T05:02:42.5607765Z   repository: Kalantari7080/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:02:42.5618127Z   token: ***
+release	UNKNOWN STEP	2026-12-09T05:02:42.5619040Z   ssh-strict: true
+release	UNKNOWN STEP	2026-12-09T05:02:42.5619943Z   ssh-user: git
+release	UNKNOWN STEP	2026-12-09T05:02:42.5621120Z   persist-credentials: true
+release	UNKNOWN STEP	2026-12-09T05:02:42.5622144Z   clean: true
+release	UNKNOWN STEP	2026-12-09T05:02:42.5623072Z   sparse-checkout-cone-mode: true
+release	UNKNOWN STEP	2026-12-09T05:02:42.5624193Z   fetch-depth: 1
+release	UNKNOWN STEP	2026-12-09T05:02:42.5625087Z   fetch-tags: false
+release	UNKNOWN STEP	2026-12-09T05:02:42.5626024Z   show-progress: true
+release	UNKNOWN STEP	2026-12-09T05:02:42.5626966Z   lfs: false
+release	UNKNOWN STEP	2026-12-09T05:02:42.5627842Z   submodules: false
+release	UNKNOWN STEP	2026-12-09T05:02:42.5628786Z   set-safe-directory: true
+release	UNKNOWN STEP	2026-12-09T05:02:42.5629905Z   allow-unsafe-pr-checkout: false
+release	UNKNOWN STEP	2026-12-09T05:02:42.5631515Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:42.8244437Z Syncing repository: Kalantari7080/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:02:42.8248491Z ##[group]Getting Git version info
+release	UNKNOWN STEP	2026-12-09T05:02:42.8251212Z Working directory is '/home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari'
+release	UNKNOWN STEP	2026-12-09T05:02:42.8281644Z [command]/usr/bin/git version
+release	UNKNOWN STEP	2026-12-09T05:02:42.8342741Z git version 2.56.1
+release	UNKNOWN STEP	2026-12-09T05:02:42.8371486Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:42.8391808Z Temporarily overriding HOME='/home/runner/work/_temp/4b7842b8-4876-4f72-8bb7-1cadd057c321' before making global git config changes
+release	UNKNOWN STEP	2026-12-09T05:02:42.8396203Z Adding repository directory to the temporary git global config as a safe directory
+release	UNKNOWN STEP	2026-12-09T05:02:42.8400772Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:02:42.8478691Z Deleting the contents of '/home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari'
+release	UNKNOWN STEP	2026-12-09T05:02:42.8483720Z ##[group]Initializing the repository
+release	UNKNOWN STEP	2026-12-09T05:02:42.8491167Z [command]/usr/bin/git init /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:02:42.8598217Z hint: Using 'master' as the name for the initial branch. This default branch name
+release	UNKNOWN STEP	2026-12-09T05:02:42.8603232Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+release	UNKNOWN STEP	2026-12-09T05:02:42.8606597Z hint: to use in all of your new repositories, which will suppress this warning,
+release	UNKNOWN STEP	2026-12-09T05:02:42.8609197Z hint: call:
+release	UNKNOWN STEP	2026-12-09T05:02:42.8610691Z hint:
+release	UNKNOWN STEP	2026-12-09T05:02:42.8612394Z hint: 	git config --global init.defaultBranch <name>
+release	UNKNOWN STEP	2026-12-09T05:02:42.8616440Z hint:
+release	UNKNOWN STEP	2026-12-09T05:02:42.8618546Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+release	UNKNOWN STEP	2026-12-09T05:02:42.8635438Z hint: 'development'. The just-created branch can be renamed via this command:
+release	UNKNOWN STEP	2026-12-09T05:02:42.8638090Z hint:
+release	UNKNOWN STEP	2026-12-09T05:02:42.8639474Z hint: 	git branch -m <name>
+release	UNKNOWN STEP	2026-12-09T05:02:42.8641342Z hint:
+release	UNKNOWN STEP	2026-12-09T05:02:42.8643721Z hint: Disable this message with "git config set advice.defaultBranchName false"
+release	UNKNOWN STEP	2026-12-09T05:02:42.8647981Z Initialized empty Git repository in /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari/.git/
+release	UNKNOWN STEP	2026-12-09T05:02:42.8654766Z [command]/usr/bin/git remote add origin https://github.com/Kalantari7080/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:02:42.8715088Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:42.8717738Z ##[group]Disabling automatic garbage collection
+release	UNKNOWN STEP	2026-12-09T05:02:42.8720101Z [command]/usr/bin/git config --local gc.auto 0
+release	UNKNOWN STEP	2026-12-09T05:02:42.8764671Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:42.8767237Z ##[group]Setting up auth
+release	UNKNOWN STEP	2026-12-09T05:02:42.8772929Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+release	UNKNOWN STEP	2026-12-09T05:02:42.8828109Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+release	UNKNOWN STEP	2026-12-09T05:02:42.9359540Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+release	UNKNOWN STEP	2026-12-09T05:02:42.9399709Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+release	UNKNOWN STEP	2026-12-09T05:02:42.9712845Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+release	UNKNOWN STEP	2026-12-09T05:02:42.9753786Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+release	UNKNOWN STEP	2026-12-09T05:02:43.0057916Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+release	UNKNOWN STEP	2026-12-09T05:02:43.0101305Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:43.0103386Z ##[group]Fetching the repository
+release	UNKNOWN STEP	2026-12-09T05:02:43.0111928Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f0bff5af5c0bdee0b43cc67b6cb0fcca711fdc3f:refs/remotes/origin/main
+release	UNKNOWN STEP	2026-12-09T05:02:43.3122075Z From https://github.com/Kalantari7080/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:02:43.3125270Z  * [new ref]         f0bff5af5c0bdee0b43cc67b6cb0fcca711fdc3f -> origin/main
+release	UNKNOWN STEP	2026-12-09T05:02:43.3131187Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:43.3132694Z ##[group]Determining the checkout info
+release	UNKNOWN STEP	2026-12-09T05:02:43.3134336Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:43.3137960Z [command]/usr/bin/git sparse-checkout disable
+release	UNKNOWN STEP	2026-12-09T05:02:43.3196811Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+release	UNKNOWN STEP	2026-12-09T05:02:43.3230947Z ##[group]Checking out the ref
+release	UNKNOWN STEP	2026-12-09T05:02:43.3235475Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+release	UNKNOWN STEP	2026-12-09T05:02:43.3345144Z Switched to a new branch 'main'
+release	UNKNOWN STEP	2026-12-09T05:02:43.3349625Z branch 'main' set up to track 'origin/main'.
+release	UNKNOWN STEP	2026-12-09T05:02:43.3357797Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:43.3407869Z [command]/usr/bin/git log -1 --format=%H
+release	UNKNOWN STEP	2026-12-09T05:02:43.3435506Z f0bff5af5c0bdee0b43cc67b6cb0fcca711fdc3f
+release	UNKNOWN STEP	2026-12-09T05:02:43.3846891Z ##[group]Run actions/setup-java@v4
+release	UNKNOWN STEP	2026-12-09T05:02:43.3847866Z with:
+release	UNKNOWN STEP	2026-12-09T05:02:43.3848614Z   distribution: temurin
+release	UNKNOWN STEP	2026-12-09T05:02:43.3849448Z   java-version: 17
+release	UNKNOWN STEP	2026-12-09T05:02:43.3850367Z   java-package: jdk
+release	UNKNOWN STEP	2026-12-09T05:02:43.3851172Z   check-latest: false
+release	UNKNOWN STEP	2026-12-09T05:02:43.3851981Z   server-id: github
+release	UNKNOWN STEP	2026-12-09T05:02:43.3852803Z   server-username: GITHUB_ACTOR
+release	UNKNOWN STEP	2026-12-09T05:02:43.3853764Z   server-password: GITHUB_TOKEN
+release	UNKNOWN STEP	2026-12-09T05:02:43.3854712Z   overwrite-settings: true
+release	UNKNOWN STEP	2026-12-09T05:02:43.3855592Z   job-status: success
+release	UNKNOWN STEP	2026-12-09T05:02:43.3863994Z   token: ***
+release	UNKNOWN STEP	2026-12-09T05:02:43.3864740Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:43.5642085Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+release	UNKNOWN STEP	2026-12-09T05:02:43.5651919Z ##[group]Installed distributions
+release	UNKNOWN STEP	2026-12-09T05:02:43.5678210Z Resolved Java 17.0.21+2 from tool-cache
+release	UNKNOWN STEP	2026-12-09T05:02:43.5679737Z Setting Java 17.0.21+2 as the default
+release	UNKNOWN STEP	2026-12-09T05:02:43.5690015Z (node:2409) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+release	UNKNOWN STEP	2026-12-09T05:02:43.5693822Z Creating toolchains.xml for JDK version 17 from temurin
+release	UNKNOWN STEP	2026-12-09T05:02:43.5696734Z (Use `node --trace-deprecation ...` to show where the warning was created)
+release	UNKNOWN STEP	2026-12-09T05:02:43.5765799Z Writing to /home/runner/.m2/toolchains.xml
+release	UNKNOWN STEP	2026-12-09T05:02:43.5767048Z 
+release	UNKNOWN STEP	2026-12-09T05:02:43.5767665Z Java configuration:
+release	UNKNOWN STEP	2026-12-09T05:02:43.5769013Z   Distribution: temurin
+release	UNKNOWN STEP	2026-12-09T05:02:43.5770631Z   Version: 17.0.21+2
+release	UNKNOWN STEP	2026-12-09T05:02:43.5772412Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:02:43.5773889Z 
+release	UNKNOWN STEP	2026-12-09T05:02:43.5775271Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:43.5805422Z Creating settings.xml with server-id: github
+release	UNKNOWN STEP	2026-12-09T05:02:43.5826363Z Writing to /home/runner/.m2/settings.xml
+release	UNKNOWN STEP	2026-12-09T05:02:43.6068157Z ##[group]Run SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+release	UNKNOWN STEP	2026-12-09T05:02:43.6070857Z ^[[36;1mSDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"^[[0m
+release	UNKNOWN STEP	2026-12-09T05:02:43.6072371Z ^[[36;1myes | "$SDKM" --licenses > /dev/null 2>&1 || true^[[0m
+release	UNKNOWN STEP	2026-12-09T05:02:43.6074209Z ^[[36;1m"$SDKM" --install "platforms;android-35" "build-tools;35.0.0" "platform-tools" > /dev/null^[[0m
+release	UNKNOWN STEP	2026-12-09T05:02:43.6076080Z ^[[36;1mecho "sdk.dir=$ANDROID_HOME" > local.properties^[[0m
+release	UNKNOWN STEP	2026-12-09T05:02:43.6135735Z shell: /usr/bin/bash -e {0}
+release	UNKNOWN STEP	2026-12-09T05:02:43.6137063Z env:
+release	UNKNOWN STEP	2026-12-09T05:02:43.6138664Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:02:43.6141638Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:02:43.6143795Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:51.7547279Z yes: standard output: Broken pipe
+release	UNKNOWN STEP	2026-12-09T05:02:53.5020335Z ##[group]Run gradle/actions/setup-gradle@v4
+release	UNKNOWN STEP	2026-12-09T05:02:53.5020766Z with:
+release	UNKNOWN STEP	2026-12-09T05:02:53.5021041Z   gradle-version: 8.10.2
+release	UNKNOWN STEP	2026-12-09T05:02:53.5021343Z   cache-disabled: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5021657Z   cache-read-only: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5021943Z   cache-write-only: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5022253Z   cache-overwrite-existing: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5022579Z   cache-cleanup: on-success
+release	UNKNOWN STEP	2026-12-09T05:02:53.5022929Z   gradle-home-cache-includes: caches
+release	UNKNOWN STEP	notifications
+release	UNKNOWN STEP	
+release	UNKNOWN STEP	2026-12-09T05:02:53.5023304Z   add-job-summary: always
+release	UNKNOWN STEP	2026-12-09T05:02:53.5023619Z   add-job-summary-as-pr-comment: never
+release	UNKNOWN STEP	2026-12-09T05:02:53.5023966Z   dependency-graph: disabled
+release	UNKNOWN STEP	2026-12-09T05:02:53.5024333Z   dependency-graph-report-dir: dependency-graph-reports
+release	UNKNOWN STEP	2026-12-09T05:02:53.5024767Z   dependency-graph-continue-on-failure: true
+release	UNKNOWN STEP	2026-12-09T05:02:53.5025149Z   build-scan-publish: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5025457Z   validate-wrappers: true
+release	UNKNOWN STEP	2026-12-09T05:02:53.5025803Z   allow-snapshot-wrappers: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5026141Z   gradle-home-cache-strict-match: false
+release	UNKNOWN STEP	2026-12-09T05:02:53.5026488Z   workflow-job-context: null
+release	UNKNOWN STEP	2026-12-09T05:02:53.5028987Z   github-token: ***
+release	UNKNOWN STEP	2026-12-09T05:02:53.5029481Z env:
+release	UNKNOWN STEP	2026-12-09T05:02:53.5029847Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:02:53.5030556Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:02:53.5031001Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:53.8722656Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+release	UNKNOWN STEP	2026-12-09T05:02:53.8723842Z Preparing cache for cleanup.
+release	UNKNOWN STEP	2026-12-09T05:02:53.8728234Z ##[group]Restore Gradle state from cache
+release	UNKNOWN STEP	2026-12-09T05:02:54.0141438Z Cache hit for restore-key: gradle-home-v1|Linux-X64|release[130c5aed16e878c2ffa39e7cd14340a5]-17024acb6e9a9c47510bc51f82651c551c154213
+release	UNKNOWN STEP	2026-12-09T05:02:54.4786026Z Received 1196205 of 1196205 (100.0%), 3.3 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:54.4787775Z Cache Size: ~1 MB (1196205 B)
+release	UNKNOWN STEP	2026-12-09T05:02:54.4819805Z [command]/usr/bin/tar -xf /home/runner/work/_temp/885f8248-0ca0-48f5-93e1-60b7ba7927dc/cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --use-compress-program unzstd
+release	UNKNOWN STEP	2026-12-09T05:02:54.5610538Z Cache restored successfully
+release	UNKNOWN STEP	2026-12-09T05:02:54.5615468Z Restored cache entry with key gradle-home-v1|Linux-X64|release[130c5aed16e878c2ffa39e7cd14340a5]-f0bff5af5c0bdee0b43cc67b6cb0fcca711fdc3f to /home/runner/.gradle/caches,/home/runner/.gradle/notifications,/home/runner/.gradle/.setup-gradle in 687ms
+release	UNKNOWN STEP	2026-12-09T05:02:54.6519182Z Cache hit for: gradle-instrumented-jars-v1-91d6e4d28dc24f4364b3dccca8657b6c
+release	UNKNOWN STEP	2026-12-09T05:02:54.6563080Z Cache hit for: gradle-transforms-v1-47b579227878d822e9c1b7f67971c1b9
+release	UNKNOWN STEP	2026-12-09T05:02:54.6589057Z Cache hit for: gradle-dependencies-v1-9a216c185610842b4bcd5c5a04d09f6f
+release	UNKNOWN STEP	2026-12-09T05:02:54.6635862Z Cache hit for: gradle-groovy-dsl-v1-70a5dda18dc9c05cd816b83fca068cd8
+release	UNKNOWN STEP	2026-12-09T05:02:54.9618964Z Received 91976 of 91976 (100.0%), 0.4 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:54.9619606Z Cache Size: ~0 MB (91976 B)
+release	UNKNOWN STEP	2026-12-09T05:02:54.9637725Z [command]/usr/bin/tar -xf /home/runner/work/_temp/957210bc-8d3c-4ec0-93ee-181a095afa29/cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --use-compress-program unzstd
+release	UNKNOWN STEP	2026-12-09T05:02:54.9764144Z Cache restored successfully
+release	UNKNOWN STEP	2026-12-09T05:02:54.9766202Z Restored cache entry with key gradle-instrumented-jars-v1-91d6e4d28dc24f4364b3dccca8657b6c to /home/runner/.gradle/caches/jars-*/*/ in 414ms
+release	UNKNOWN STEP	2026-12-09T05:02:55.0586942Z Received 160963 of 160963 (100.0%), 0.6 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:55.0588591Z Cache Size: ~0 MB (160963 B)
+release	UNKNOWN STEP	2026-12-09T05:02:55.0620842Z [command]/usr/bin/tar -xf /home/runner/work/_temp/5a28f965-811b-4df1-9f6a-d2c0b8d44794/cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --use-compress-program unzstd
+release	UNKNOWN STEP	2026-12-09T05:02:55.0952586Z Cache restored successfully
+release	UNKNOWN STEP	2026-12-09T05:02:55.0954583Z Restored cache entry with key gradle-groovy-dsl-v1-70a5dda18dc9c05cd816b83fca068cd8 to /home/runner/.gradle/caches/*/groovy-dsl/*/ in 533ms
+release	UNKNOWN STEP	2026-12-09T05:02:55.7731547Z Received 96468992 of 240771338 (40.1%), 91.6 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:55.7914088Z Received 130023424 of 334381238 (38.9%), 123.8 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:56.6925899Z Received 240771338 of 240771338 (100.0%), 119.2 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:56.6927980Z Cache Size: ~230 MB (240771338 B)
+release	UNKNOWN STEP	2026-12-09T05:02:56.7127605Z [command]/usr/bin/tar -xf /home/runner/work/_temp/44a90c59-6d30-4184-904e-14d0a6237e2b/cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --use-compress-program unzstd
+release	UNKNOWN STEP	2026-12-09T05:02:56.8006127Z Received 276824064 of 334381238 (82.8%), 131.3 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:57.1396511Z Received 334381238 of 334381238 (100.0%), 135.7 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:02:57.1397173Z Cache Size: ~319 MB (334381238 B)
+release	UNKNOWN STEP	2026-12-09T05:02:57.1562792Z [command]/usr/bin/tar -xf /home/runner/work/_temp/2d47f4c1-4d48-4088-bb11-bbb7ec2e58c6/cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --use-compress-program unzstd
+release	UNKNOWN STEP	2026-12-09T05:02:57.8285339Z Cache restored successfully
+release	UNKNOWN STEP	2026-12-09T05:02:57.8486842Z Restored cache entry with key gradle-dependencies-v1-9a216c185610842b4bcd5c5a04d09f6f to /home/runner/.gradle/caches/modules-*/files-*/*/*/*/* in 3286ms
+release	UNKNOWN STEP	2026-12-09T05:02:58.6432368Z Cache restored successfully
+release	UNKNOWN STEP	2026-12-09T05:02:58.6544631Z Restored cache entry with key gradle-transforms-v1-47b579227878d822e9c1b7f67971c1b9 to /home/runner/.gradle/caches/transforms-4/*/,/home/runner/.gradle/caches/*/transforms/*/ in 4092ms
+release	UNKNOWN STEP	2026-12-09T05:02:58.6618142Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:58.6680553Z ##[group]All Gradle Wrapper jars are valid
+release	UNKNOWN STEP	2026-12-09T05:02:58.6681231Z 
+release	UNKNOWN STEP	2026-12-09T05:02:58.6681641Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:02:58.7136559Z ##[group]Provision Gradle 8.10.2
+release	UNKNOWN STEP	2026-12-09T05:03:02.4471944Z Cache hit for: gradle-8.10.2
+release	UNKNOWN STEP	2026-12-09T05:03:03.5646929Z Received 134217728 of 136494016 (98.3%), 127.9 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:03:03.6392882Z Received 136494016 of 136494016 (100.0%), 121.0 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:03:03.6394724Z Cache Size: ~130 MB (136494016 B)
+release	UNKNOWN STEP	2026-12-09T05:03:03.6419957Z [command]/usr/bin/tar -xf /home/runner/work/_temp/7ccd9c58-a25c-4937-9747-ae5777944aca/cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --use-compress-program unzstd
+release	UNKNOWN STEP	2026-12-09T05:03:03.8511204Z Cache restored successfully
+release	UNKNOWN STEP	2026-12-09T05:03:03.8574055Z Restored Gradle distribution gradle-8.10.2 from cache to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
+release	UNKNOWN STEP	2026-12-09T05:03:03.8591982Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
+release	UNKNOWN STEP	2026-12-09T05:03:04.9471219Z Extracted Gradle 8.10.2 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
+release	UNKNOWN STEP	2026-12-09T05:03:04.9472754Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle
+release	UNKNOWN STEP	2026-12-09T05:03:04.9474071Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:03:05.0242294Z ##[group]Run echo "" | base64 -d > release.jks
+release	UNKNOWN STEP	2026-12-09T05:03:05.0242747Z ^[[36;1mecho "" | base64 -d > release.jks^[[0m
+release	UNKNOWN STEP	2026-12-09T05:03:05.0281937Z shell: /usr/bin/bash -e {0}
+release	UNKNOWN STEP	2026-12-09T05:03:05.0282268Z env:
+release	UNKNOWN STEP	2026-12-09T05:03:05.0282631Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:03:05.0283175Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:03:05.0283641Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+release	UNKNOWN STEP	2026-12-09T05:03:05.0283987Z   GRADLE_USER_HOME: /home/runner/.gradle
+release	UNKNOWN STEP	2026-12-09T05:03:05.0284327Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+release	UNKNOWN STEP	2026-12-09T05:03:05.0284668Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+release	UNKNOWN STEP	2026-12-09T05:03:05.0285150Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+release	UNKNOWN STEP	2026-12-09T05:03:05.0285666Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+release	UNKNOWN STEP	2026-12-09T05:03:05.0286025Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+release	UNKNOWN STEP	2026-12-09T05:03:05.0286374Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:03:05.0741714Z ##[group]Run gradle clean assembleRelease bundleRelease --no-daemon --stacktrace
+release	UNKNOWN STEP	2026-12-09T05:03:05.0742341Z ^[[36;1mgradle clean assembleRelease bundleRelease --no-daemon --stacktrace^[[0m
+release	UNKNOWN STEP	2026-12-09T05:03:05.0777179Z shell: /usr/bin/bash -e {0}
+release	UNKNOWN STEP	2026-12-09T05:03:05.0777482Z env:
+release	UNKNOWN STEP	2026-12-09T05:03:05.0777841Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:03:05.0778392Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+release	UNKNOWN STEP	2026-12-09T05:03:05.0778866Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+release	UNKNOWN STEP	2026-12-09T05:03:05.0779229Z   GRADLE_USER_HOME: /home/runner/.gradle
+release	UNKNOWN STEP	2026-12-09T05:03:05.0779565Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+release	UNKNOWN STEP	2026-12-09T05:03:05.0779916Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+release	UNKNOWN STEP	2026-12-09T05:03:05.0780524Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+release	UNKNOWN STEP	2026-12-09T05:03:05.0781051Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+release	UNKNOWN STEP	2026-12-09T05:03:05.0781457Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+release	UNKNOWN STEP	2026-12-09T05:03:05.0781947Z   KEYSTORE_FILE: /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari/release.jks
+release	UNKNOWN STEP	2026-12-09T05:03:05.0782631Z   KEYSTORE_PASSWORD: 
+release	UNKNOWN STEP	2026-12-09T05:03:05.0782892Z   KEY_ALIAS: 
+release	UNKNOWN STEP	2026-12-09T05:03:05.0783143Z   KEY_PASSWORD: 
+release	UNKNOWN STEP	2026-12-09T05:03:05.0783398Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:03:06.0443224Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+release	UNKNOWN STEP	2026-12-09T05:03:07.5417636Z Daemon will be stopped at the end of the build 
+release	UNKNOWN STEP	2026-12-09T05:03:16.7452123Z > Task :app:clean UP-TO-DATE
+release	UNKNOWN STEP	2026-12-09T05:03:16.8441145Z > Task :app:buildKotlinToolingMetadata
+release	UNKNOWN STEP	2026-12-09T05:03:16.8460619Z > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+release	UNKNOWN STEP	2026-12-09T05:03:16.8481266Z > Task :app:preBuild UP-TO-DATE
+release	UNKNOWN STEP	2026-12-09T05:03:16.8491486Z > Task :app:preReleaseBuild UP-TO-DATE
+release	UNKNOWN STEP	2026-12-09T05:03:17.1429697Z > Task :app:generateReleaseResValues
+release	UNKNOWN STEP	2026-12-09T05:03:17.2418722Z > Task :app:checkReleaseAarMetadata
+release	UNKNOWN STEP	2026-12-09T05:03:17.2419745Z > Task :app:mapReleaseSourceSetPaths
+release	UNKNOWN STEP	2026-12-09T05:03:17.2420821Z > Task :app:generateReleaseResources
+release	UNKNOWN STEP	2026-12-09T05:03:18.3471482Z > Task :app:packageReleaseResources
+release	UNKNOWN STEP	2026-12-09T05:03:19.0421586Z > Task :app:mergeReleaseResources
+release	UNKNOWN STEP	2026-12-09T05:03:19.1441741Z > Task :app:createReleaseCompatibleScreenManifests
+release	UNKNOWN STEP	2026-12-09T05:03:19.1450482Z > Task :app:extractDeepLinksRelease
+release	UNKNOWN STEP	2026-12-09T05:03:19.2463325Z > Task :app:parseReleaseLocalResources
+release	UNKNOWN STEP	2026-12-09T05:03:19.3421283Z > Task :app:processReleaseMainManifest
+release	UNKNOWN STEP	2026-12-09T05:03:19.4431633Z > Task :app:processReleaseManifest
+release	UNKNOWN STEP	2026-12-09T05:03:19.5419063Z > Task :app:javaPreCompileRelease
+release	UNKNOWN STEP	2026-12-09T05:03:19.5424525Z > Task :app:extractProguardFiles
+release	UNKNOWN STEP	2026-12-09T05:03:19.5425200Z > Task :app:mergeReleaseJniLibFolders
+release	UNKNOWN STEP	2026-12-09T05:03:19.6451548Z > Task :app:mergeReleaseNativeLibs
+release	UNKNOWN STEP	2026-12-09T05:03:19.7431678Z > Task :app:processReleaseManifestForPackage
+release	UNKNOWN STEP	2026-12-09T05:03:19.7480527Z 
+release	UNKNOWN STEP	2026-12-09T05:03:19.7494525Z > Task :app:stripReleaseDebugSymbols
+release	UNKNOWN STEP	2026-12-09T05:03:19.7496051Z Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so.
+release	UNKNOWN STEP	2026-12-09T05:03:19.7496929Z 
+release	UNKNOWN STEP	2026-12-09T05:03:19.7497250Z > Task :app:checkReleaseDuplicateClasses
+release	UNKNOWN STEP	2026-12-09T05:03:19.8461464Z > Task :app:desugarReleaseFileDependencies
+release	UNKNOWN STEP	2026-12-09T05:03:19.8488541Z > Task :app:mergeReleaseStartupProfile
+release	UNKNOWN STEP	2026-12-09T05:03:19.8501312Z > Task :app:extractReleaseNativeSymbolTables
+release	UNKNOWN STEP	2026-12-09T05:03:19.8514500Z > Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+release	UNKNOWN STEP	2026-12-09T05:03:20.2421360Z > Task :app:mergeReleaseArtProfile
+release	UNKNOWN STEP	2026-12-09T05:03:20.2451074Z > Task :app:mergeReleaseShaders
+release	UNKNOWN STEP	2026-12-09T05:03:20.2472155Z > Task :app:compileReleaseShaders NO-SOURCE
+release	UNKNOWN STEP	2026-12-09T05:03:20.2506456Z > Task :app:generateReleaseAssets UP-TO-DATE
+release	UNKNOWN STEP	2026-12-09T05:03:20.3431144Z > Task :app:mergeReleaseAssets
+release	UNKNOWN STEP	2026-12-09T05:03:20.3461390Z > Task :app:processReleaseResources
+release	UNKNOWN STEP	2026-12-09T05:03:20.3520870Z > Task :app:compressReleaseAssets
+release	UNKNOWN STEP	2026-12-09T05:03:21.1481623Z > Task :app:extractReleaseVersionControlInfo
+release	UNKNOWN STEP	2026-12-09T05:03:21.3421996Z > Task :app:collectReleaseDependencies
+release	UNKNOWN STEP	2026-12-09T05:03:21.6420935Z > Task :app:sdkReleaseDependencyData
+release	UNKNOWN STEP	2026-12-09T05:03:21.6493794Z > Task :app:optimizeReleaseResources
+release	UNKNOWN STEP	2026-12-09T05:03:21.6551181Z > Task :app:validateSigningRelease
+release	UNKNOWN STEP	2026-12-09T05:03:21.7471630Z > Task :app:writeReleaseAppMetadata
+release	UNKNOWN STEP	2026-12-09T05:03:21.7472441Z > Task :app:writeReleaseSigningConfigVersions
+release	UNKNOWN STEP	2026-12-09T05:03:21.7501059Z > Task :app:processApplicationManifestReleaseForBundle
+release	UNKNOWN STEP	2026-12-09T05:03:21.8494856Z > Task :app:configureReleaseDependencies
+release	UNKNOWN STEP	2026-12-09T05:03:22.3441380Z > Task :app:bundleReleaseResources
+release	UNKNOWN STEP	2026-12-09T05:03:22.3471012Z > Task :app:parseReleaseIntegrityConfig
+release	UNKNOWN STEP	2026-12-09T05:03:32.6421543Z > Task :app:mergeExtDexRelease
+release	UNKNOWN STEP	2026-12-09T05:03:38.3415580Z 
+release	UNKNOWN STEP	2026-12-09T05:03:38.3431487Z > Task :app:compileReleaseKotlin
+release	UNKNOWN STEP	2026-12-09T05:03:38.3440991Z w: file:///home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari/app/src/main/java/com/daadosetad/app/ui/AppUi.kt:358:44 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+release	UNKNOWN STEP	2026-12-09T05:03:38.4425713Z 
+release	UNKNOWN STEP	2026-12-09T05:03:38.4451768Z > Task :app:compileReleaseJavaWithJavac NO-SOURCE
+release	UNKNOWN STEP	2026-12-09T05:03:39.1451499Z > Task :app:generateReleaseLintVitalReportModel
+release	UNKNOWN STEP	2026-12-09T05:03:41.6431211Z > Task :app:dexBuilderRelease
+release	UNKNOWN STEP	2026-12-09T05:03:41.7491375Z > Task :app:mergeReleaseGlobalSynthetics
+release	UNKNOWN STEP	2026-12-09T05:03:41.8427735Z > Task :app:processReleaseJavaRes
+release	UNKNOWN STEP	2026-12-09T05:03:44.0431554Z > Task :app:mergeReleaseJavaResource
+release	UNKNOWN STEP	2026-12-09T05:03:48.7451385Z > Task :app:mergeDexRelease
+release	UNKNOWN STEP	2026-12-09T05:03:49.0418367Z > Task :app:buildReleasePreBundle
+release	UNKNOWN STEP	2026-12-09T05:03:49.9425524Z > Task :app:compileReleaseArtProfile
+release	UNKNOWN STEP	2026-12-09T05:03:50.0421510Z > Task :app:packageRelease FAILED
+release	UNKNOWN STEP	2026-12-09T05:03:50.5421552Z > Task :app:packageReleaseBundle
+release	UNKNOWN STEP	2026-12-09T05:03:56.6451137Z 
+release	UNKNOWN STEP	2026-12-09T05:03:56.6451870Z > Task :app:lintVitalAnalyzeRelease
+release	UNKNOWN STEP	2026-12-09T05:03:56.6452796Z FAILURE: Build failed with an exception.
+release	UNKNOWN STEP	2026-12-09T05:03:56.6461448Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796792590051.json
+release	UNKNOWN STEP	2026-12-09T05:03:56.6471793Z 
+release	UNKNOWN STEP	2026-12-09T05:03:56.6501469Z * What went wrong:
+release	UNKNOWN STEP	2026-12-09T05:03:56.6530929Z Execution failed for task ':app:packageRelease'.
+release	UNKNOWN STEP	2026-12-09T05:03:56.6561330Z > A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+release	UNKNOWN STEP	2026-12-09T05:03:56.6581626Z    > com.android.ide.common.signing.KeytoolException: Failed to read key  from store "/home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari/release.jks": Tag number over 30 is not supported
+release	UNKNOWN STEP	2026-12-09T05:03:56.6590682Z 
+release	UNKNOWN STEP	2026-12-09T05:03:56.6620855Z * Try:
+release	UNKNOWN STEP	2026-12-09T05:03:56.6651015Z > Run with --info or --debug option to get more log output.
+release	UNKNOWN STEP	2026-12-09T05:03:56.6651881Z > Run with --scan to get full insights.
+release	UNKNOWN STEP	2026-12-09T05:03:56.6680893Z > Get more help at https://help.gradle.org.
+release	UNKNOWN STEP	2026-12-09T05:03:56.6701413Z 
+release	UNKNOWN STEP	2026-12-09T05:03:56.6741025Z * Exception is:
+release	UNKNOWN STEP	2026-12-09T05:03:56.6781390Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:packageRelease'.
+release	UNKNOWN STEP	2026-12-09T05:03:56.6783082Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6784532Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6785822Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6787533Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6789648Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6791548Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6793284Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+release	UNKNOWN STEP	2026-12-09T05:03:56.6794849Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7433597Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7435244Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7436714Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7438154Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7439801Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7442251Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7443892Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7445328Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7446995Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7448543Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7450036Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7451715Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7453108Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7454653Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7456448Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7458366Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7460096Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7472868Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7474804Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7476384Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7477668Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7478835Z 	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7480399Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7481893Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7483226Z 	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7484802Z 	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7486318Z 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7488090Z 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7489894Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7496148Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7497775Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7499170Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7500948Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7502524Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7504213Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7505768Z 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7507436Z 	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7508953Z 	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7552576Z 	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7553982Z 	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7555257Z 	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7556751Z 	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7558405Z 	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7559950Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7561644Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7563066Z 	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7564302Z 	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7565628Z 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7566970Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7568262Z 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7569565Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7570954Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7572809Z Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+release	UNKNOWN STEP	2026-12-09T05:03:56.7575140Z 	at org.gradle.workers.internal.DefaultWorkerExecutor$WorkItemExecution.waitForCompletion(DefaultWorkerExecutor.java:287)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7576718Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$2(DefaultAsyncWorkTracker.java:130)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7577874Z 	at org.gradle.internal.Factories$1.create(Factories.java:31)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7578929Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:335)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7661322Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:318)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7662924Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLock(DefaultWorkerLeaseService.java:323)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7664556Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:126)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7666228Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$0(DefaultAsyncWorkTracker.java:100)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7667494Z 	at org.gradle.internal.Factories$1.create(Factories.java:31)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7668564Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:335)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7671066Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsIsolatedTask(DefaultWorkerLeaseService.java:211)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7672533Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsIsolatedTask(DefaultWorkerLeaseService.java:200)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7674085Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:100)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7675582Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForAll(DefaultAsyncWorkTracker.java:78)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7676935Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForCompletion(DefaultAsyncWorkTracker.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7678227Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7679555Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7681175Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7682646Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7684101Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7685593Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7687068Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7688508Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7689899Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7731853Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7733368Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7734755Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7735953Z 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7737082Z 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7738159Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7739168Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7741082Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7742991Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7744672Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7746230Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7747705Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7749186Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7750744Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7751995Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7753044Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7754215Z 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7755766Z 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7756924Z 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7758214Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7759740Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7761949Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7763441Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7764991Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7766569Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7768247Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7769959Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7771707Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7773124Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7774481Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7775868Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7776853Z 	at org.gradle.internal.Either$Right.fold(Either.java:175)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7777743Z 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7778790Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7779907Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7781322Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7782681Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7783948Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7785243Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7786740Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7787986Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7789570Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7791908Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7793840Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7795778Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7797659Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7799349Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7801037Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7802645Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7803822Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:107)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7804905Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:56)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7806415Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7808276Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7810357Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7812014Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:56)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7813518Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7815205Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7816981Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7818637Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7822969Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7824516Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7826026Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7827381Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7828655Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7830002Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7831494Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7832665Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7834916Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7836871Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7838688Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7840396Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7841623Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7842784Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7843855Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7845040Z 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7846599Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7848086Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7849918Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7852090Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7853649Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7855147Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7856628Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7858151Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7859600Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7871077Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7872733Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7874547Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7876198Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7877656Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7879143Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7880831Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7882306Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7883752Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7885057Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7887200Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7889036Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7891397Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7893084Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7894722Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7896593Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7898206Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7899487Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7900858Z 	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7902259Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7903786Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7905488Z 	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7906805Z 	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7908340Z 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7910498Z 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7912349Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7914221Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7915858Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7917298Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7918742Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7920367Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7921789Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7923343Z 	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7925041Z 	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7926573Z 	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7928002Z 	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7929305Z 	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7930724Z 	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7932228Z 	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7933912Z 	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7935483Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7937105Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7938469Z 	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7939672Z 	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7954316Z 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7955796Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7957180Z 	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7958574Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7959890Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7962192Z Caused by: java.lang.RuntimeException: com.android.ide.common.signing.KeytoolException: Failed to read key  from store "/home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari/release.jks": Tag number over 30 is not supported
+release	UNKNOWN STEP	2026-12-09T05:03:56.7964938Z 	at com.android.build.gradle.internal.packaging.IncrementalPackagerBuilder.withSigning(IncrementalPackagerBuilder.java:232)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7966538Z 	at com.android.build.gradle.tasks.PackageAndroidArtifact$Companion.doTask(PackageAndroidArtifact.kt:1091)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7967972Z 	at com.android.build.gradle.tasks.PackageAndroidArtifact$Companion.access$doTask(PackageAndroidArtifact.kt:923)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7969512Z 	at com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable.doExecute(PackageAndroidArtifact.kt:523)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7971168Z 	at com.android.build.gradle.internal.workeractions.WorkActionAdapter.execute(WorkActionAdapter.kt:38)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7972405Z 	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:63)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7973608Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7974871Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:62)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7976147Z 	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:100)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7977477Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:62)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7978618Z 	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7979526Z 	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7991447Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7993337Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7994945Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7996328Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7997729Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+release	UNKNOWN STEP	2026-12-09T05:03:56.7999137Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8000661Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8002071Z 	at org.gradle.workers.internal.AbstractWorker.executeWrappedInBuildOperation(AbstractWorker.java:41)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8003694Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.execute(NoIsolationWorkerFactory.java:59)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8005061Z 	at org.gradle.workers.internal.DefaultWorkerExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:174)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8006660Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8008429Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8014308Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner$1.run(DefaultConditionalExecutionQueue.java:169)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8015682Z 	at org.gradle.internal.Factories$1.create(Factories.java:31)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8016763Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8018270Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8019765Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:132)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8021557Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:164)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8023566Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:133)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8024674Z 	... 2 more
+release	UNKNOWN STEP	2026-12-09T05:03:56.8026059Z Caused by: com.android.ide.common.signing.KeytoolException: Failed to read key  from store "/home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari/release.jks": Tag number over 30 is not supported
+release	UNKNOWN STEP	2026-12-09T05:03:56.8027903Z 	at com.android.ide.common.signing.KeystoreHelper.getCertificateInfo(KeystoreHelper.java:254)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8029417Z 	at com.android.build.gradle.internal.packaging.IncrementalPackagerBuilder.withSigning(IncrementalPackagerBuilder.java:172)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8030702Z 	... 32 more
+release	UNKNOWN STEP	2026-12-09T05:03:56.8031218Z Caused by: java.io.IOException: Tag number over 30 is not supported
+release	UNKNOWN STEP	2026-12-09T05:03:56.8032200Z 	at com.android.ide.common.signing.KeystoreHelper.getCertificateInfo(KeystoreHelper.java:230)
+release	UNKNOWN STEP	2026-12-09T05:03:56.8033012Z 	... 33 more
+release	UNKNOWN STEP	2026-12-09T05:03:56.8033207Z 
+release	UNKNOWN STEP	2026-12-09T05:03:56.8033214Z 
+release	UNKNOWN STEP	2026-12-09T05:03:56.8033374Z BUILD FAILED in 51s
+release	UNKNOWN STEP	2026-12-09T05:03:56.8033814Z 52 actionable tasks: 51 executed, 1 up-to-date
+release	UNKNOWN STEP	2026-12-09T05:03:57.1913108Z ##[error]Process completed with exit code 1.
+release	UNKNOWN STEP	2026-12-09T05:03:57.2065179Z Post job cleanup.
+release	UNKNOWN STEP	2026-12-09T05:03:57.4816132Z In post-action step
+release	UNKNOWN STEP	2026-12-09T05:03:57.4829472Z ##[group]Stopping Gradle daemons
+release	UNKNOWN STEP	2026-12-09T05:03:57.4830535Z Stopping Gradle daemons for /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
+release	UNKNOWN STEP	2026-12-09T05:03:57.4846545Z [command]/home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle --stop
+release	UNKNOWN STEP	2026-12-09T05:03:58.2091111Z No Gradle daemons are running.
+release	UNKNOWN STEP	2026-12-09T05:03:58.2235745Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:03:58.2236965Z Not performing cache-cleanup due to build failure
+release	UNKNOWN STEP	2026-12-09T05:03:58.2237799Z ##[group]Caching Gradle state
+release	UNKNOWN STEP	2026-12-09T05:03:59.7621771Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari --files-from manifest.txt --use-compress-program zstdmt
+release	UNKNOWN STEP	2026-12-09T05:04:00.2282336Z Sent 1205790 of 1205790 (100.0%), 4.3 MBs/sec
+release	UNKNOWN STEP	2026-12-09T05:04:00.3470962Z Saved cache entry with key gradle-home-v1|Linux-X64|release[130c5aed16e878c2ffa39e7cd14340a5]-f0bff5af5c0bdee0b43cc67b6cb0fcca711fdc3f from /home/runner/.gradle/caches,/home/runner/.gradle/notifications,/home/runner/.gradle/.setup-gradle in 600ms
+release	UNKNOWN STEP	2026-12-09T05:04:00.3473224Z ##[endgroup]
+release	UNKNOWN STEP	2026-12-09T05:04:00.3477792Z Generating Job Summary
+release	UNKNOWN STEP	2026-12-09T05:04:00.3499860Z Completed post-action step
+release	UNKNOWN STEP	2026-12-09T05:04:00.3757401Z Post job cleanup.
+release	UNKNOWN STEP	2026-12-09T05:04:00.5137993Z (node:3014) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+release	UNKNOWN STEP	2026-12-09T05:04:00.5138797Z (Use `node --trace-deprecation ...` to show where the warning was created)
+release	UNKNOWN STEP	2026-12-09T05:04:00.5371132Z Post job cleanup.
+release	UNKNOWN STEP	2026-12-09T05:04:00.6333849Z [command]/usr/bin/git version
+release	UNKNOWN STEP	2026-12-09T05:04:00.6379186Z git version 2.56.1
+release	UNKNOWN STEP	2026-12-09T05:04:00.6417025Z Temporarily overriding HOME='/home/runner/work/_temp/741c059b-7987-4603-99d3-edd77830a724' before making global git config changes
+release	UNKNOWN STEP	2026-12-09T05:04:00.6418476Z Adding repository directory to the temporary git global config as a safe directory
+release	UNKNOWN STEP	2026-12-09T05:04:00.6422221Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/daftar-hesab-moshtari/daftar-hesab-moshtari
+release	UNKNOWN STEP	2026-12-09T05:04:00.6468432Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+release	UNKNOWN STEP	2026-12-09T05:04:00.6511827Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+release	UNKNOWN STEP	2026-12-09T05:04:00.6850381Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+release	UNKNOWN STEP	2026-12-09T05:04:00.6884889Z http.https://github.com/.extraheader
+release	UNKNOWN STEP	2026-12-09T05:04:00.6897352Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+release	UNKNOWN STEP	2026-12-09T05:04:00.6941530Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+release	UNKNOWN STEP	2026-12-09T05:04:00.7277313Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+release	UNKNOWN STEP	2026-12-09T05:04:00.7317365Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+release	UNKNOWN STEP	2026-12-09T05:04:00.7824892Z Cleaning up orphan processes
+release	UNKNOWN STEP	2026-12-09T05:04:00.8213953Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
